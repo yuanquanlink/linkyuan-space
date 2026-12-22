@@ -1,5 +1,7 @@
 # LinkYuan Space · 个人网站源码
 
+[![Stars](https://img.shields.io/github/stars/yuanquanlink/linkyuan-space?style=flat-square&color=f59e0b)](https://github.com/yuanquanlink/linkyuan-space/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE) [![Issues](https://img.shields.io/github/issues/yuanquanlink/linkyuan-space?style=flat-square&color=3b82f6)](https://github.com/yuanquanlink/linkyuan-space/issues) [![Live Site](https://img.shields.io/badge/Live-linkyuan--space.pages.dev-0f766e?style=flat-square)](https://linkyuan-space.pages.dev/)
+
 > Source code for [**linkyuan-space.pages.dev**](https://linkyuan-space.pages.dev/) — a clean, fast, paper-inspired personal site built with a custom Python static generator.
 
 ## Structure
