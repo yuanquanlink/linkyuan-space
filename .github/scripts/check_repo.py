@@ -80,9 +80,6 @@ def check_docs() -> None:
             target = raw.strip().split()[0].strip("<>")
             if target.startswith(("http://", "https://", "mailto:", "#")):
                 continue
-            if target.startswith("../"):
-                fail(f"{rel} 含有仓库外相对链接: {target}")
-                continue
             local = (path.parent / target.split("#", 1)[0]).resolve()
             try:
                 local.relative_to(ROOT)
