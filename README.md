@@ -8,6 +8,7 @@
   <a href="https://linkyuan-space.pages.dev/"><strong>在线访问</strong></a> ·
   <a href="#screenshots">网站截图</a> ·
   <a href="#site">网站内容与作品入口</a> ·
+  <a href="#history">开发历程</a> ·
   <a href="#layout">目录导览</a> ·
   <a href="#run">本地运行与构建</a> ·
   <a href="#checks">检查脚本</a>
@@ -75,6 +76,33 @@ GitHub：[https://github.com/yuanquanlink](https://github.com/yuanquanlink)
 - 站点地图：[/sitemap.xml](https://linkyuan-space.pages.dev/sitemap.xml)
 
 本仓库里的 [`content/projects.json`](content/projects.json) 目前有 8 件作品，模板首屏文案也和上述线上页面不同。公开仓库是一份源码快照，和 2026-12-23 的线上版本并不相同。看当前站点，以线上页面为准。
+
+<a id="history"></a>
+## 开发历程
+
+个人网站从 2026-10-17 的第一版，到 2026-12-22「原泉 · 递过去」上线，中间经历了多次改版。开发历程按时间记录每一版改了什么、为什么改、怎么验证的，并附版本时间线表和各版本当时的截图。
+
+- [开发历程](docs/development-history.md)
+
+**设计文档**
+
+- [《递过去》产品设计文档（摘要）](docs/design/diguoqu-prd.md)
+- [《递过去》视觉与动作规范（摘要）](docs/design/diguoqu-visual-and-motion.md)
+- [《递过去》技术方案（摘要）](docs/design/diguoqu-technical-plan.md)
+- [《递过去》验收单（摘要）](docs/design/diguoqu-acceptance-checklist.md)
+- [2026-12-01 网站调研与改进建议（摘要）](docs/design/2026-12-01-research-and-improvements.md)
+
+**验证记录**
+
+- [「原泉 · 递过去」上线记录（摘要）](docs/verification/2026-12-22-launch-record.md)
+- [2026-11 性能与平滑优化记录（摘要）](docs/verification/2026-11-performance-and-smoothing.md)
+- [2026-12-01 完整版检查（摘要）](docs/verification/2026-12-01-complete-release-checks.md)
+
+**有意思的小部分**
+
+- [想法宇宙投稿台](docs/parts/ideas-universe-studio.md)
+- [口播停顿整理小工具](docs/parts/koubo-pause-tool.md)
+- [水环星尘视觉效果](docs/parts/water-ring-stardust.md)
 
 <a id="layout"></a>
 ## 目录导览
